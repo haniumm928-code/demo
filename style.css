@@ -1,0 +1,99 @@
+
+  * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        } 
+        section {
+            width: 100vw;
+            height: 9vh;
+            background-color: rgb(51, 55, 59);
+            display: flex;
+            
+   }
+        .header h1 {
+            display: inline-block;
+            color: white;
+            font-size: 45px;
+            font-weight: 600;
+            font-family: cursive;
+            padding: 10px 40px 30px 70px;
+
+        }
+        .header1 p {
+            display: inline-block;
+            color: white;
+            font-size: 25px;
+            font-weight: 600;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 30px 30px 20px 20px;
+         }
+         .header1{
+            margin-left: 650px;
+            
+         }
+         .header1 p:hover{
+            color: rgb(162, 72, 30);
+            cursor: pointer;
+         }
+         .img{
+            background-image: url(./camera-lens-photo-technique.jpg);
+            width: 100%;
+            height: 91vh;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+
+         }
+            .img h1{
+                color: white;
+                font-size: 70px;
+                font-weight: 600;
+                font-family: Arial, Helvetica, sans-serif;
+                padding: 200px 0px 0px 500px;
+            }
+            .img h1:hover{
+                color: rgb(162, 72, 30);
+                cursor: pointer;
+                font-family: cursive;
+            }
+            .btn1{
+                display: inline-block;
+                color: white;
+                font-size: 25px;
+                font-weight: 600;
+                font-family: Arial, Helvetica, sans-serif;
+                padding: 10px 20px 10px 20px;
+                border: 2px solid white;
+                margin-left: 500px;
+                margin-top: 30px;
+                border-radius: 8px;
+            }
+            .btn1:hover{
+                background-color: rgb(162, 72, 30);
+                cursor: pointer;
+                border: 4px solid white;
+                
+            }
+            .btn2{
+                display: inline-block;
+                color: black;
+                font-size: 25px;
+                font-weight: 600;
+                font-family: Arial, Helvetica, sans-serif;
+                padding: 10px 20px 10px 20px;
+              margin-left: 20px;
+                margin-top: 30px;
+                border-radius: 8px;
+                background-color: white;
+
+            }
+            .btn2:hover{
+                
+                cursor: pointer;
+                border: 8px solid rgb(162, 72, 30);
+                
+            }
+           
+            
